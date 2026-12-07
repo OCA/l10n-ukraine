@@ -1,0 +1,11 @@
+[project]
+name = "odoo-addons-oca-l10n-ukraine"
+version = "19.0.20261207.0"
+dependencies = [
+    "odoo-addon-l10n_ua_hr_job_classifier==19.0.*",
+]
+classifiers=[
+    "Programming Language :: Python",
+    "Framework :: Odoo",
+    "Framework :: Odoo :: 19.0",
+]
