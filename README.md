@@ -21,7 +21,7 @@ Available addons
 ----------------
 addon | version | maintainers | summary
 --- | --- | --- | ---
-[l10n_ua_hr_job_classifier](l10n_ua_hr_job_classifier/) | 18.0.1.0.0 | <a href='https://github.com/PeleOlala'><img src='https://github.com/PeleOlala.png' width='32' height='32' style='border-radius:50%;' alt='PeleOlala'/></a> | Ukrainian National Classifier of Occupations DK 003:2010
+[l10n_ua_hr_job_classifier](l10n_ua_hr_job_classifier/) | 18.0.1.0.1 | <a href='https://github.com/PeleOlala'><img src='https://github.com/PeleOlala.png' width='32' height='32' style='border-radius:50%;' alt='PeleOlala'/></a> | Ukrainian National Classifier of Occupations DK 003:2010
 
 [//]: # (end addons)
 

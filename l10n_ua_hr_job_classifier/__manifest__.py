@@ -1,6 +1,6 @@
 {
     "name": "Ukraine - HR Job Classifier (DK 003:2010)",
-    "version": "18.0.1.0.0",
+    "version": "18.0.1.0.1",
     "category": "Localization/Ukraine",
     "license": "AGPL-3",
     "author": "Holodaieva Olha, Odoo Community Association (OCA)",
