@@ -4,7 +4,7 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: Odoo Server 18.0\n"
+"Project-Id-Version: Odoo Server 19.0\n"
 "Report-Msgid-Bugs-To: \n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -21,6 +21,11 @@ msgstr ""
 #. module: l10n_ua_hr_job_classifier
 #: model:ir.model.fields,field_description:l10n_ua_hr_job_classifier.field_l10n_ua_hr_job_classification_catalog__pc_count
 msgid "# Profession Classifier"
+msgstr ""
+
+#. module: l10n_ua_hr_job_classifier
+#: model_terms:ir.ui.view,arch_db:l10n_ua_hr_job_classifier.l10n_ua_hr_job_classification_catalog_view_hierarchy
+msgid "<i class=\"fa fa-list text-muted\" title=\"classifications\"/>"
 msgstr ""
 
 #. module: l10n_ua_hr_job_classifier
@@ -109,12 +114,6 @@ msgstr ""
 #: model:ir.model.fields,field_description:l10n_ua_hr_job_classifier.field_l10n_ua_hr_job_classification__display_name
 #: model:ir.model.fields,field_description:l10n_ua_hr_job_classifier.field_l10n_ua_hr_job_classification_catalog__display_name
 msgid "Display Name"
-msgstr ""
-
-#. module: l10n_ua_hr_job_classifier
-#: model_terms:ir.ui.view,arch_db:l10n_ua_hr_job_classifier.l10n_ua_hr_job_classification_catalog_view_search
-#: model_terms:ir.ui.view,arch_db:l10n_ua_hr_job_classifier.l10n_ua_hr_job_classification_view_search
-msgid "Group By"
 msgstr ""
 
 #. module: l10n_ua_hr_job_classifier
