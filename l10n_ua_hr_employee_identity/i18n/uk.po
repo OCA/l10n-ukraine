@@ -10,6 +10,7 @@ msgstr ""
 "PO-Revision-Date: 2026-08-06 10:59+0000\n"
 "Last-Translator: \n"
 "Language-Team: \n"
+"Language: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
@@ -31,7 +32,8 @@ msgstr "%s: Серія паспорта має містити 2 літери (н
 #. odoo-python
 #: code:addons/l10n_ua_hr_employee_identity/models/hr_employee.py:0
 msgid "%s: RNOKPP is filled while marked as refused — clear one of them."
-msgstr "%s: РНОКПП заповнено попри позначку про відмову — очистіть одне з полів."
+msgstr ""
+"%s: РНОКПП заповнено попри позначку про відмову — очистіть одне з полів."
 
 #. module: l10n_ua_hr_employee_identity
 #: model_terms:ir.ui.view,arch_db:l10n_ua_hr_employee_identity.hr_employee_form_l10n_ua
@@ -152,12 +154,12 @@ msgstr "Шестизначний номер внутрішнього паспо�
 #. module: l10n_ua_hr_employee_identity
 #: model:ir.model.fields,help:l10n_ua_hr_employee_identity.field_hr_employee__l10n_ua_rnokpp
 msgid ""
-"Tax registration number issued by the State Tax Service of Ukraine. Distinct"
-" from the generic Identification No. Required for state reports (1-DF, 413, "
+"Tax registration number issued by the State Tax Service of Ukraine. Distinct "
+"from the generic Identification No. Required for state reports (1-DF, 413, "
 "Д1) unless the employee has refused it for religious reasons."
 msgstr ""
-"Реєстраційний номер облікової картки платника податків (РНОКПП), виданий ДПС"
-" України. Відрізняється від загального поля «Ідентифікаційний номер». "
+"Реєстраційний номер облікової картки платника податків (РНОКПП), виданий ДПС "
+"України. Відрізняється від загального поля «Ідентифікаційний номер». "
 "Обов’язковий для державних звітів (1-ДФ, 413, Д1), окрім випадку відмови з "
 "релігійних мотивів."
 
@@ -168,8 +170,8 @@ msgid ""
 "corresponding mark in the passport). When set, RNOKPP must be empty; "
 "passport series and number are used instead in state reports."
 msgstr ""
-"Працівник офіційно відмовився від РНОКПП з релігійних мотивів (з відповідною"
-" позначкою в паспорті). Якщо прапорець встановлено, поле РНОКПП має бути "
+"Працівник офіційно відмовився від РНОКПП з релігійних мотивів (з відповідною "
+"позначкою в паспорті). Якщо прапорець встановлено, поле РНОКПП має бути "
 "порожнім; у державних звітах використовуються серія та номер паспорта."
 
 #. module: l10n_ua_hr_employee_identity
