@@ -1,7 +1,8 @@
 [project]
 name = "odoo-addons-oca-l10n-ukraine"
-version = "19.0.20261207.0"
+version = "19.0.20261215.0"
 dependencies = [
+    "odoo-addon-l10n_ua_hr_job_classification==19.0.*",
     "odoo-addon-l10n_ua_hr_job_classifier==19.0.*",
 ]
 classifiers=[
