@@ -4,7 +4,7 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: Odoo Server 18.0\n"
+"Project-Id-Version: Odoo Server 19.0\n"
 "Report-Msgid-Bugs-To: \n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -38,11 +38,13 @@ msgstr ""
 
 #. module: l10n_ua_hr_employee_identity
 #: model:ir.model.fields,field_description:l10n_ua_hr_employee_identity.field_hr_employee__l10n_ua_disability_expiry_date
+#: model:ir.model.fields,field_description:l10n_ua_hr_employee_identity.field_hr_version__l10n_ua_disability_expiry_date
 msgid "Certificate Expiry Date"
 msgstr ""
 
 #. module: l10n_ua_hr_employee_identity
 #: model:ir.model.fields,help:l10n_ua_hr_employee_identity.field_hr_employee__l10n_ua_disability_group
+#: model:ir.model.fields,help:l10n_ua_hr_employee_identity.field_hr_version__l10n_ua_disability_group
 msgid ""
 "Current disability group. Empty means no disability. History of changes is "
 "preserved in the chatter."
@@ -50,6 +52,7 @@ msgstr ""
 
 #. module: l10n_ua_hr_employee_identity
 #: model:ir.model.fields,help:l10n_ua_hr_employee_identity.field_hr_employee__l10n_ua_disability_expiry_date
+#: model:ir.model.fields,help:l10n_ua_hr_employee_identity.field_hr_version__l10n_ua_disability_expiry_date
 msgid ""
 "Date when the disability certificate expires. After this date the employee "
 "must undergo a re-examination by MSEK to renew the certificate or re-"
@@ -58,12 +61,20 @@ msgstr ""
 
 #. module: l10n_ua_hr_employee_identity
 #: model:ir.model.fields,field_description:l10n_ua_hr_employee_identity.field_hr_employee__l10n_ua_disability_certificate
+#: model:ir.model.fields,field_description:l10n_ua_hr_employee_identity.field_hr_version__l10n_ua_disability_certificate
 msgid "Disability Certificate"
 msgstr ""
 
 #. module: l10n_ua_hr_employee_identity
 #: model:ir.model.fields,field_description:l10n_ua_hr_employee_identity.field_hr_employee__l10n_ua_disability_group
+#: model:ir.model.fields,field_description:l10n_ua_hr_employee_identity.field_hr_version__l10n_ua_disability_group
 msgid "Disability Group"
+msgstr ""
+
+#. module: l10n_ua_hr_employee_identity
+#: model:ir.model.fields,field_description:l10n_ua_hr_employee_identity.field_hr_employee__display_name
+#: model:ir.model.fields,field_description:l10n_ua_hr_employee_identity.field_hr_version__display_name
+msgid "Display Name"
 msgstr ""
 
 #. module: l10n_ua_hr_employee_identity
@@ -77,18 +88,24 @@ msgid "Employee"
 msgstr ""
 
 #. module: l10n_ua_hr_employee_identity
-#: model:ir.model.fields.selection,name:l10n_ua_hr_employee_identity.selection__hr_employee__l10n_ua_disability_group__group1
+#: model:ir.model.fields.selection,name:l10n_ua_hr_employee_identity.selection__hr_version__l10n_ua_disability_group__group1
 msgid "Group I"
 msgstr ""
 
 #. module: l10n_ua_hr_employee_identity
-#: model:ir.model.fields.selection,name:l10n_ua_hr_employee_identity.selection__hr_employee__l10n_ua_disability_group__group2
+#: model:ir.model.fields.selection,name:l10n_ua_hr_employee_identity.selection__hr_version__l10n_ua_disability_group__group2
 msgid "Group II"
 msgstr ""
 
 #. module: l10n_ua_hr_employee_identity
-#: model:ir.model.fields.selection,name:l10n_ua_hr_employee_identity.selection__hr_employee__l10n_ua_disability_group__group3
+#: model:ir.model.fields.selection,name:l10n_ua_hr_employee_identity.selection__hr_version__l10n_ua_disability_group__group3
 msgid "Group III"
+msgstr ""
+
+#. module: l10n_ua_hr_employee_identity
+#: model:ir.model.fields,field_description:l10n_ua_hr_employee_identity.field_hr_employee__id
+#: model:ir.model.fields,field_description:l10n_ua_hr_employee_identity.field_hr_version__id
+msgid "ID"
 msgstr ""
 
 #. module: l10n_ua_hr_employee_identity
@@ -107,9 +124,10 @@ msgstr ""
 
 #. module: l10n_ua_hr_employee_identity
 #: model:ir.model.fields,help:l10n_ua_hr_employee_identity.field_hr_employee__l10n_ua_disability_certificate
+#: model:ir.model.fields,help:l10n_ua_hr_employee_identity.field_hr_version__l10n_ua_disability_certificate
 msgid ""
-"Number of the disability certificate. Required when the disability "
-"group is set."
+"Number of the disability certificate. Required when the disability group is "
+"set."
 msgstr ""
 
 #. module: l10n_ua_hr_employee_identity
@@ -163,6 +181,11 @@ msgstr ""
 msgid ""
 "Unique record number in the Unified State Demographic Register. Optional — "
 "included in tax reports if available."
+msgstr ""
+
+#. module: l10n_ua_hr_employee_identity
+#: model:ir.model,name:l10n_ua_hr_employee_identity.model_hr_version
+msgid "Version"
 msgstr ""
 
 #. module: l10n_ua_hr_employee_identity
